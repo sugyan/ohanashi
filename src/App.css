@@ -65,7 +65,8 @@
 }
 
 @keyframes pulse {
-  0%, 100% {
+  0%,
+  100% {
     opacity: 1;
   }
   50% {
@@ -95,17 +96,17 @@
   .app {
     padding: 1rem;
   }
-  
+
   .app h1 {
     font-size: 2.5rem;
   }
-  
+
   .speech-button {
     padding: 1.2rem 1.5rem;
     font-size: 1.1rem;
     min-height: 70px;
   }
-  
+
   .button-container {
     gap: 1rem;
   }
@@ -116,17 +117,17 @@
   .app {
     padding: 0.5rem;
   }
-  
+
   .app h1 {
     font-size: 2rem;
   }
-  
+
   .speech-button {
     padding: 1rem;
     font-size: 1rem;
     min-height: 60px;
   }
-  
+
   .subtitle {
     font-size: 1rem;
     margin-bottom: 1.5rem;
@@ -143,24 +144,21 @@
   color: #333;
 }
 
-
-
-
 @media (max-width: 768px) {
   .app {
     padding: 1rem;
   }
-  
+
   .app h1 {
     font-size: 2.5rem;
   }
-  
+
   .speech-button {
     padding: 1.2rem 1.5rem;
     font-size: 1.1rem;
     min-height: 70px;
   }
-  
+
   .button-container {
     gap: 1rem;
   }
